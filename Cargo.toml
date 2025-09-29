@@ -4,6 +4,6 @@ version = "0.1.0"
 edition = "2024"
 
 [dependencies]
-turnkey_enclave_encrypt = "0.3.0"
+turnkey_enclave_encrypt = { git = "https://github.com/tkhq/rust-sdk.git", rev = "5ffb8635e41d0fbe18c8b251ba4da3f32a88b1d8" }
 aptos-indexer-processor-sdk = { git = "https://github.com/aptos-labs/aptos-indexer-processor-sdk.git", rev = "605969487bdb1352979b49b9b2ae9526fddd8436" }
 aptos-sdk = { git = "https://github.com/aptos-labs/aptos-core", rev = "2dd9c73b27fdcbe78c7391fd43c9a5d00b93e686" }
